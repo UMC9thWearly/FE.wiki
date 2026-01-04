@@ -4,7 +4,7 @@ Issue란 작업해야 할 사항을 의미합니다. (Milestone을 통해 분류
 
 ## Format
 
-### title
+### Title
 
 ```
 `작업 제목`  
