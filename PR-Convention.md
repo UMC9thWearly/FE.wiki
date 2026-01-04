@@ -1,7 +1,7 @@
 # 📢 PR(Pull Request) Convention
 <br>
 PR이란 자신의 코드 변경 사항을 현재 소스 코드에 병합해달라고 제안하는 기능입니다.
-<br>
+
 ## Format
 
 ### Title
